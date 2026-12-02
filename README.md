@@ -112,7 +112,6 @@ The GitHub Wrapped snapshot shared on 2 December 2026 reported **169 commits**, 
 - Configured and maintained this portfolio as a Render Static Site connected to GitHub, using automatic deployments from the main branch and checking deployment status.
 - Practised relational database design, SQL migrations, authentication concepts, role-based permissions and Row Level Security.
 - Built practical Node.js experience through Vercel serverless API functions for the Stellah’s Poultry Shop project, including request handling and order validation.
-- Explored M-PESA Daraja integration in a sandbox environment; this is not live payment processing.
 
 ## Learning goals
 
