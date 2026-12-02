@@ -36,7 +36,7 @@ These reflect technologies and concepts I have used in coursework and practical 
 
 **Technology Department Attaché — Swahilipot Hub Foundation**
 
-- Worked with React.js, Next.js and Django on dynamic, user-focused web application development.
+- Gained practical exposure to React.js, Next.js and Django through dynamic, user-focused web application development.
 - Used Git and GitHub for version control, collaboration and project tracking.
 - Assisted with software installation, networking, system maintenance, environment setup and technical troubleshooting.
 - Applied problem-solving, communication, teamwork and time-management skills while contributing to Technology Department tasks.
