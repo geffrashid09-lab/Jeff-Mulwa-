@@ -93,6 +93,10 @@ Collaborative work on a staff and attachment portal concept for Swahilipot, cove
 
 My 2026 progress has moved across practical computer support and networking; responsive web applications for community and small-business needs; collaborative full-stack workflows; and Python-based research software involving video processing and evidence integrity. This reflects growing exposure to frontend development, backend logic, relational databases, deployment, access control and software testing.
 
+### GitHub Wrapped 2026 snapshot
+
+The GitHub Wrapped snapshot shared on 2 December 2026 reported **169 commits**, **26 active days**, a **6-day streak** and a **Top 50%** activity ranking. November was the strongest month in the snapshot. These are a point-in-time account activity summary, not a measure of project quality or a final year-end total.
+
 ## Achievements and learning
 
 - **KCB Tujiajiri Scholarship (2026):** Supports my ICT Certificate training at Yatta Technical and Vocational College. KCB Foundation describes Tujiajiri as a vocational-skills and enterprise-development programme delivered through participating training institutions ([programme information](https://foundation.kcbgroup.com/programs/2jiajiri/)).
