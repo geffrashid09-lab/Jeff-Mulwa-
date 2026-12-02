@@ -1,6 +1,6 @@
-# Geoffrey Mutinda (also known as Jeff Mulwa) — ICT Portfolio
+# Geoffrey Mutinda (also known as Jef Mulwa) — ICT Portfolio
 
-I am Geoffrey Mutinda, also known as Jeff Mulwa, a Kenya-based ICT undergraduate at Mount Kenya University and ICT Certificate trainee at Yatta Technical and Vocational College. I am developing practical skills in IT support, computer maintenance, networking and software development.
+I am Geoffrey Mutinda, also known as Jef Mulwa, a Kenya-based ICT undergraduate at Mount Kenya University and ICT Certificate trainee at Yatta Technical and Vocational College. I am developing practical skills in IT support, computer maintenance, networking and software development.
 
 My approach is to learn by building: understand a problem, design a useful solution, implement it, test it and improve it through feedback.
 
@@ -10,7 +10,7 @@ My approach is to learn by building: understand a problem, design a useful solut
 - **Scholarship:** My 2026 ICT Certificate training at Yatta Technical and Vocational College is supported through the KCB Tujiajiri Scholarship.
 - **Interests:** Full-stack development, backend engineering, database systems and technology for community development
 - **Current focus:** JavaScript, SQL, PostgreSQL, authentication, API design, application security, testing and deployment
-- **Location:** Kenya
+- **Location:** Nairobi, Kenya
 
 ## Skills and technologies
 
@@ -70,6 +70,28 @@ A WordPress-based website prototype for Yatta Technical and Vocational College, 
 **Technology and experience:** WordPress content management and website prototyping.
 
 **Current stage:** Prototype work; no public demo link is currently listed.
+
+### 4. CLEARCALL — Football Decision Intelligence
+
+An independent, research-first football incident assessment prototype focused initially on handball incidents. CLEARCALL organises match evidence and supports structured, human-reviewed assessments; it does not make or replace refereeing decisions.
+
+**Technology:** Python, Streamlit, SQLite, OpenCV and SHA-256 hashing.
+
+**Current stage:** Local research prototype, Phase 2 — Evidence Integrity & Traceability. Current work includes registered video evidence, frame extraction, evidence hashes and integrity verification. It is still under development and is not presented as a production officiating system.
+
+**Source code:** Local development project; a public GitHub repository is not currently listed.
+
+### 5. SwahiliPot Attachee Connect — Collaborative Project
+
+Collaborative work on a staff and attachment portal concept for Swahilipot, covering multiple departments and role-based workflows. This is collaborative project experience, not an independently owned product.
+
+**Project architecture:** React, TypeScript, Vite and Supabase, including PostgreSQL, Supabase Auth, Row Level Security and Realtime. Shared project work included a multi-role structure and database-backed workflows.
+
+**Attribution:** Collaborative contribution. The preview environment is access-protected, so no public demo link is provided here.
+
+## 2026 development journey
+
+My 2026 progress has moved across practical computer support and networking; responsive web applications for community and small-business needs; collaborative full-stack workflows; and Python-based research software involving video processing and evidence integrity. This reflects growing exposure to frontend development, backend logic, relational databases, deployment, access control and software testing.
 
 ## Achievements and learning
 
