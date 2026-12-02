@@ -32,7 +32,7 @@ These reflect technologies and concepts I have used in coursework and practical 
 - Provided basic technical support to students and staff.
 - Practised network cabling and small LAN setups during class projects.
 
-**IT Support Attachment — Swahilipot (volunteer/event support)**
+**Volunteer IT and Event Support — Swahilipot**
 
 - Helped set up and run LAN networking for the PIW at Swahilipot.
 - Assisted with server cleaning and basic equipment maintenance.
@@ -55,7 +55,7 @@ A community-focused fish marketplace and delivery-coordination platform being de
 **Current stage:** Development and controlled pilot preparation. End-to-end workflow verification, production release checks and onboarding of genuine suppliers remain before a wider pilot.
 
 - [Project website](https://thika-fishlink.vercel.app)
-- [Project repository](https://github.com/geffrashid09-lab/thika-fishlink)
+- **Source code:** Private repository; access is not publicly listed.
 
 ### 2. Stellah’s Poultry Shop
 
