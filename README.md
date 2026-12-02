@@ -1,13 +1,13 @@
 # Geoffrey Mutinda (Jeff Mulwa) — ICT Portfolio
 
-I am Geoffrey Mutinda, also known as Jeff Mulwa, a Kenya-based ICT undergraduate at Mount Kenya University and ICT Certificate trainee at Yatta Technical and Vocational College. I am developing practical skills in IT support, computer maintenance, networking and software development.
+I am Geoffrey Mutinda, also known as Jeff Mulwa, a Kenya-based Information Technology (IT) undergraduate at Mount Kenya University and an ICT trainee at Yatta Technical and Vocational College. I am developing practical skills in IT support, computer maintenance, networking and software development.
 
 My approach is to learn by building: understand a problem, design a useful solution, implement it, test it and improve it through feedback.
 
 ## About me
 
-- **Education:** Undergraduate studies in ICT at Mount Kenya University; Certificate in ICT at Yatta Technical and Vocational College (2026–present); KCSE at St. Michael Secondary School (2021–2024), mean grade C Plain
-- **Scholarship:** My 2026 ICT Certificate training at Yatta Technical and Vocational College is supported through the KCB Tujiajiri Scholarship.
+- **Education:** Bachelor's Degree in Information Technology (IT) at Mount Kenya University (currently pursuing, 2026–present); currently undertaking training towards a Certificate in ICT at Yatta Technical and Vocational College (2026–present; certificate not yet awarded); KCSE at St. Michael Secondary School (2021–2024), mean grade C Plain
+- **Scholarship:** My 2026 ICT training at Yatta Technical and Vocational College is supported through the KCB Tujiajiri Scholarship. This scholarship support is for my Yatta training, not my MKU degree.
 - **Interests:** Full-stack development, backend engineering, database systems and technology for community development
 - **Current focus:** JavaScript, SQL, PostgreSQL, authentication, API design, application security, testing and deployment
 - **Location:** Nairobi, Kenya
@@ -27,7 +27,7 @@ These reflect technologies and concepts I have used in coursework and practical 
 
 ## Experience and practical ICT training
 
-**ICT Student — Yatta Technical and Vocational College (2026–present)**
+**ICT Trainee — Yatta Technical and Vocational College (2026–present; certificate not yet awarded)**
 
 - Assembled and configured desktop computers for the college lab.
 - Installed operating systems and applications.
@@ -104,7 +104,7 @@ The GitHub Wrapped snapshot shared on 2 December 2026 reported **170 contributio
 - **DigiKen:** Digital skills training certificate.
 - **Swahilipot:** 2026 hackathon participation certificate.
 - Built and deployed practical web application prototypes using GitHub and Vercel.
-- Configured and maintained this portfolio as a Render Static Site connected to GitHub, using automatic deployments from the main branch and checking deployment status.
+- Configured and maintained this portfolio as a Render Static Site connected to GitHub. The production service tracks the main branch, while this review version is deployed separately from the `portfolio/2026-developer-journey` branch.
 - Practised relational database design, SQL migrations, authentication concepts, role-based permissions and Row Level Security.
 - Built practical Node.js experience through Vercel serverless API functions for the Stellah’s Poultry Shop project, including request handling and order validation.
 
