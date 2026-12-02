@@ -18,7 +18,7 @@ These reflect technologies and concepts I have used in coursework and practical 
 
 - **IT support and hardware:** PC assembly, hardware troubleshooting, computer maintenance, Windows and application installation, antivirus installation, MS Office and basic user support
 - **Networking:** LAN setup, IP addressing, network cabling and basic router configuration
-- **Programming and frontend:** HTML5, CSS3, JavaScript, Node.js (practical experience building Vercel serverless functions), Python (used to develop CLEARCALL), basic C and responsive layouts
+- **Programming and web development:** HTML5, CSS3, JavaScript, React.js, Next.js and Django (practical exposure during the Swahilipot Technology Department attachment), Node.js (practical experience building Vercel serverless functions), Python (used to develop CLEARCALL), basic C and responsive layouts
 - **Backend and data:** SQL, PostgreSQL, SQLite, Supabase, relational database design and REST API concepts
 - **Application and video processing:** Streamlit (Python app framework), OpenCV (video/frame processing) and SHA-256 hashing (file-integrity verification)
 - **Tools and deployment:** Git, GitHub, PowerShell, Supabase CLI, Vercel, Render (static-site hosting and Git-connected deployments) and WordPress (website prototyping)
@@ -33,12 +33,13 @@ These reflect technologies and concepts I have used in coursework and practical 
 - Provided basic technical support to students and staff.
 - Practised network cabling and small LAN setups during class projects.
 
-**Volunteer IT and Event Support — Swahilipot**
+**Technology Department Attaché — Swahilipot Hub Foundation**
 
-- Helped set up and run LAN networking for the PIW at Swahilipot.
-- Assisted with server cleaning and basic equipment maintenance.
-- Connected projectors and displayed Bolt logos and brand visuals during the Bolt event to improve brand visibility and support event marketing.
-- Checked LED screen status during the Blue Economy event and Swahili Cultural Festival at Swahilipot.
+- Worked with React.js, Next.js and Django on dynamic, user-focused web application development.
+- Used Git and GitHub for version control, collaboration and project tracking.
+- Assisted with software installation, networking, system maintenance, environment setup and technical troubleshooting.
+- Applied problem-solving, communication, teamwork and time-management skills while contributing to Technology Department tasks.
+- Also supported Swahilipot activities through LAN setup for the PIW, server cleaning and basic equipment maintenance, projector connections and Bolt brand-display support, and LED-screen status checks during the Blue Economy event and Swahili Cultural Festival.
 
 **Student leadership**
 
