@@ -86,17 +86,9 @@ An independent, research-first football incident assessment prototype focused in
 
 **Source code:** Local development project; a public GitHub repository is not currently listed.
 
-### 5. SwahiliPot Attachee Connect — Collaborative Project
-
-Collaborative work on a staff and attachment portal concept for Swahilipot, covering multiple departments and role-based workflows. This is collaborative project experience, not an independently owned product.
-
-**Project architecture:** React, TypeScript, Vite and Supabase, including PostgreSQL, Supabase Auth, Row Level Security and Realtime. Shared project work included a multi-role structure and database-backed workflows.
-
-**Attribution:** Collaborative contribution. The preview environment is access-protected, so no public demo link is provided here.
-
 ## 2026 development journey
 
-My 2026 progress has moved across practical computer support and networking; responsive web applications for community and small-business needs; collaborative full-stack workflows; and Python-based research software involving video processing and evidence integrity. This reflects growing exposure to frontend development, backend logic, relational databases, deployment, access control and software testing.
+My 2026 progress has moved across practical computer support and networking; responsive web applications for community and small-business needs; backend and database development; and Python-based research software involving video processing and evidence integrity. This reflects growing exposure to frontend development, backend logic, relational databases, deployment, access control and software testing.
 
 ### GitHub Wrapped 2026 snapshot
 
