@@ -18,8 +18,9 @@ These reflect technologies and concepts I have used in coursework and practical 
 
 - **IT support and hardware:** PC assembly, hardware troubleshooting, computer maintenance, Windows and application installation, antivirus installation, MS Office and basic user support
 - **Networking:** LAN setup, IP addressing, network cabling and basic router configuration
-- **Programming and frontend:** HTML5, CSS3, JavaScript, Node.js (practical experience building Vercel serverless functions), basic Python and C, responsive layouts
-- **Backend and data:** SQL, PostgreSQL, Supabase, relational database design and REST API concepts
+- **Programming and frontend:** HTML5, CSS3, JavaScript, Node.js (practical experience building Vercel serverless functions), Python (used to develop CLEARCALL), basic C and responsive layouts
+- **Backend and data:** SQL, PostgreSQL, SQLite, Supabase, relational database design and REST API concepts
+- **Application and video processing:** Streamlit (Python app framework), OpenCV (video/frame processing) and SHA-256 hashing (file-integrity verification)
 - **Tools and deployment:** Git, GitHub, PowerShell, Supabase CLI, Vercel, Render (static-site hosting and Git-connected deployments) and WordPress (website prototyping)
 - **Workplace skills:** Typing, data entry, customer support, communication, teamwork and problem-solving
 
