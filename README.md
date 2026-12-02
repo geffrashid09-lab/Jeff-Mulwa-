@@ -1,4 +1,4 @@
-# Geoffrey Mutinda (also known as Jeff Mulwa) — ICT Portfolio
+# Geoffrey Mutinda (Jeff Mulwa) — ICT Portfolio
 
 I am Geoffrey Mutinda, also known as Jeff Mulwa, a Kenya-based ICT undergraduate at Mount Kenya University and ICT Certificate trainee at Yatta Technical and Vocational College. I am developing practical skills in IT support, computer maintenance, networking and software development.
 
@@ -6,7 +6,7 @@ My approach is to learn by building: understand a problem, design a useful solut
 
 ## About me
 
-- **Education:** Undergraduate studies in ICT at Mount Kenya University; Certificate in ICT at Yatta Technical and Vocational College (2026–present)
+- **Education:** Undergraduate studies in ICT at Mount Kenya University; Certificate in ICT at Yatta Technical and Vocational College (2026–present); KCSE at St. Michael Secondary School (2021–2024), mean grade C Plain
 - **Scholarship:** My 2026 ICT Certificate training at Yatta Technical and Vocational College is supported through the KCB Tujiajiri Scholarship.
 - **Interests:** Full-stack development, backend engineering, database systems and technology for community development
 - **Current focus:** JavaScript, SQL, PostgreSQL, authentication, API design, application security, testing and deployment
