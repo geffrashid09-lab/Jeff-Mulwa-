@@ -23,7 +23,7 @@ These reflect technologies and concepts I have used in coursework and practical 
 - **Tools and deployment:** Git, GitHub, PowerShell, Supabase CLI, Vercel, Render (static-site hosting and Git-connected deployments) and WordPress (website prototyping)
 - **Workplace skills:** Typing, data entry, customer support, communication, teamwork and problem-solving
 
-## Practical ICT experience
+## Experience and practical ICT training
 
 **ICT Student — Yatta Technical and Vocational College (2026–present)**
 
@@ -32,12 +32,17 @@ These reflect technologies and concepts I have used in coursework and practical 
 - Provided basic technical support to students and staff.
 - Practised network cabling and small LAN setups during class projects.
 
-**IT Support Attachment — Swahilipot**
+**IT Support Attachment — Swahilipot (volunteer/event support)**
 
 - Helped set up and run LAN networking for the PIW at Swahilipot.
 - Assisted with server cleaning and basic equipment maintenance.
 - Connected projectors and displayed Bolt logos and brand visuals during the Bolt event to improve brand visibility and support event marketing.
 - Checked LED screen status during the Blue Economy event and Swahili Cultural Festival at Swahilipot.
+
+**Student leadership**
+
+- Served as class representative at Yatta Technical and Vocational College in 2026.
+- Served as class representative at St. Michael Secondary School during 2021–2022.
 
 ## Selected projects
 
@@ -108,12 +113,6 @@ The GitHub Wrapped snapshot shared on 2 December 2026 reported **169 commits**, 
 - Practised relational database design, SQL migrations, authentication concepts, role-based permissions and Row Level Security.
 - Built practical Node.js experience through Vercel serverless API functions for the Stellah’s Poultry Shop project, including request handling and order validation.
 - Explored M-PESA Daraja integration in a sandbox environment; this is not live payment processing.
-
-## Education
-
-- **Mount Kenya University** — Undergraduate studies in Information and Communication Technology (ICT).
-- **Yatta Technical and Vocational College** — Certificate in Information Communication Technology (ICT), 2026–present; my training is supported through the KCB Tujiajiri Scholarship.
-- **St. Michael Secondary School** — Kenya Certificate of Secondary Education (KCSE), 2021–2024; **Mean Grade: C Plain**.
 
 ## Learning goals
 
