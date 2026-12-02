@@ -21,7 +21,8 @@ These reflect technologies and concepts I have used in coursework and practical 
 - **Programming and web development:** HTML5, CSS3, JavaScript, React.js, Next.js and Django (practical exposure during the Swahilipot Technology Department attachment), Node.js (practical experience building Vercel serverless functions), Python (used to develop CLEARCALL), basic C and responsive layouts
 - **Backend and data:** SQL, PostgreSQL, SQLite, Supabase, relational database design and REST API concepts
 - **Application and video processing:** Streamlit (Python app framework), OpenCV (video/frame processing) and SHA-256 hashing (file-integrity verification)
-- **Tools and deployment:** Git, GitHub, PowerShell, Supabase CLI, Vercel, Render (static-site hosting and Git-connected deployments) and WordPress (website prototyping)
+- **Development environments and editors:** Windows, Ubuntu Linux through WSL, Visual Studio Code (VS Code), Windows Notepad and Docker Desktop (local development/container tooling)
+- **Developer tools and deployment:** Git, GitHub, PowerShell, Supabase CLI, npm/npx, Vercel, Render (static-site hosting and Git-connected deployments) and WordPress (website prototyping)
 - **Workplace skills:** Typing, data entry, customer support, communication, teamwork and problem-solving
 
 ## Experience and practical ICT training
