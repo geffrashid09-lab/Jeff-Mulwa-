@@ -1,16 +1,16 @@
-# Geoffrey Mutinda (also known as Jeff Mulwa) — ICT Portfolio
+# Geoffrey Mutinda (Jeff Mulwa) — ICT Portfolio
 
-I am Geoffrey Mutinda, also known as Jeff Mulwa, a Kenya-based ICT undergraduate at Mount Kenya University and ICT Certificate trainee at Yatta Technical and Vocational College. I am developing practical skills in IT support, computer maintenance, networking and software development.
+I am Geoffrey Mutinda, also known as Jeff Mulwa, a Kenya-based Information Technology (IT) undergraduate at Mount Kenya University and an ICT trainee at Yatta Technical and Vocational College. I am developing practical skills in IT support, computer maintenance, networking and software development.
 
 My approach is to learn by building: understand a problem, design a useful solution, implement it, test it and improve it through feedback.
 
 ## About me
 
-- **Education:** Undergraduate studies in ICT at Mount Kenya University; Certificate in ICT at Yatta Technical and Vocational College (2026–present)
-- **Scholarship:** My 2026 ICT Certificate training at Yatta Technical and Vocational College is supported through the KCB Tujiajiri Scholarship.
+- **Education:** Bachelor's Degree in Information Technology (IT) at Mount Kenya University (currently pursuing, 2026–present); currently undertaking training towards a Certificate in ICT at Yatta Technical and Vocational College (2026–present; certificate not yet awarded); KCSE at St. Michael Secondary School (2021–2024), mean grade C Plain
+- **Scholarship:** My 2026 ICT training at Yatta Technical and Vocational College is supported through the KCB Tujiajiri Scholarship. This scholarship support is for my Yatta training, not my MKU degree.
 - **Interests:** Full-stack development, backend engineering, database systems and technology for community development
 - **Current focus:** JavaScript, SQL, PostgreSQL, authentication, API design, application security, testing and deployment
-- **Location:** Kenya
+- **Location:** Nairobi, Kenya
 
 ## Skills and technologies
 
@@ -18,26 +18,34 @@ These reflect technologies and concepts I have used in coursework and practical 
 
 - **IT support and hardware:** PC assembly, hardware troubleshooting, computer maintenance, Windows and application installation, antivirus installation, MS Office and basic user support
 - **Networking:** LAN setup, IP addressing, network cabling and basic router configuration
-- **Programming and frontend:** HTML5, CSS3, JavaScript, Node.js (practical experience building Vercel serverless functions), basic Python and C, responsive layouts
-- **Backend and data:** SQL, PostgreSQL, Supabase, relational database design and REST API concepts
-- **Tools and deployment:** Git, GitHub, PowerShell, Supabase CLI, Vercel, Render (static-site hosting and Git-connected deployments) and WordPress (website prototyping)
+- **Programming and web development:** HTML5, CSS3, JavaScript, React.js, Next.js and Django (practical exposure during the Swahilipot Technology Department attachment), Node.js (practical experience building Vercel serverless functions), Python (used to develop CLEARCALL), basic C and responsive layouts
+- **Backend and data:** SQL, PostgreSQL, SQLite, Supabase, relational database design and REST API concepts
+- **Application and video processing:** Streamlit (Python app framework), OpenCV (video/frame processing) and SHA-256 hashing (file-integrity verification)
+- **Development environments and editors:** Windows, Ubuntu Linux through WSL, Visual Studio Code (VS Code), Windows Notepad and Docker Desktop (local development/container tooling)
+- **Developer tools and deployment:** Git, GitHub, PowerShell, Supabase CLI, npm/npx, Vercel, Render (static-site hosting and Git-connected deployments) and WordPress (website prototyping)
 - **Workplace skills:** Typing, data entry, customer support, communication, teamwork and problem-solving
 
-## Practical ICT experience
+## Experience and practical ICT training
 
-**ICT Student — Yatta Technical and Vocational College (2026–present)**
+**ICT Trainee — Yatta Technical and Vocational College (2026–present; certificate not yet awarded)**
 
 - Assembled and configured desktop computers for the college lab.
 - Installed operating systems and applications.
 - Provided basic technical support to students and staff.
 - Practised network cabling and small LAN setups during class projects.
 
-**IT Support Attachment — Swahilipot**
+**Technology Department Attaché — Swahilipot Hub Foundation**
 
-- Helped set up and run LAN networking for the PIW at Swahilipot.
-- Assisted with server cleaning and basic equipment maintenance.
-- Connected projectors and displayed Bolt logos and brand visuals during the Bolt event to improve brand visibility and support event marketing.
-- Checked LED screen status during the Blue Economy event and Swahili Cultural Festival at Swahilipot.
+- Gained practical exposure to React.js, Next.js and Django through dynamic, user-focused web application development.
+- Used Git and GitHub for version control, collaboration and project tracking.
+- Assisted with software installation, networking, system maintenance, environment setup and technical troubleshooting.
+- Applied problem-solving, communication, teamwork and time-management skills while contributing to Technology Department tasks.
+- Also supported Swahilipot activities through LAN setup for the PIW, server cleaning and basic equipment maintenance, projector connections and Bolt brand-display support, and LED-screen status checks during the Blue Economy event and Swahili Cultural Festival.
+
+**Student leadership**
+
+- Served as class representative at Yatta Technical and Vocational College in 2026.
+- Served as class representative at St. Michael Secondary School during 2021–2022.
 
 ## Selected projects
 
@@ -50,7 +58,7 @@ A community-focused fish marketplace and delivery-coordination platform being de
 **Current stage:** Development and controlled pilot preparation. End-to-end workflow verification, production release checks and onboarding of genuine suppliers remain before a wider pilot.
 
 - [Project website](https://thika-fishlink.vercel.app)
-- [Project repository](https://github.com/geffrashid09-lab/thika-fishlink)
+- **Source code:** Private repository; access is not publicly listed.
 
 ### 2. Stellah’s Poultry Shop
 
@@ -71,6 +79,24 @@ A WordPress-based website prototype for Yatta Technical and Vocational College, 
 
 **Current stage:** Prototype work; no public demo link is currently listed.
 
+### 4. CLEARCALL — Football Decision Intelligence
+
+An independent, research-first football incident assessment prototype focused initially on handball incidents. CLEARCALL organises match evidence and supports structured, human-reviewed assessments; it does not make or replace refereeing decisions.
+
+**Technology:** Python, Streamlit, SQLite, OpenCV and SHA-256 hashing.
+
+**Current stage:** Local research prototype, Phase 2 — Evidence Integrity & Traceability. Current work includes registered video evidence, frame extraction, evidence hashes and integrity verification. It is still under development and is not presented as a production officiating system.
+
+**Source code:** Local development project; a public GitHub repository is not currently listed.
+
+## 2026 development journey
+
+My 2026 progress has moved across practical computer support and networking; responsive web applications for community and small-business needs; backend and database development; and Python-based research software involving video processing and evidence integrity. This reflects growing exposure to frontend development, backend logic, relational databases, deployment, access control and software testing.
+
+### GitHub Wrapped 2026 snapshot
+
+The GitHub Wrapped snapshot shared on 2 December 2026 reported **170 contributions**, **27 active days**, a **6-day longest streak** and **8 pull requests**. November was the strongest month, with **151 contributions**. These are point-in-time account activity metrics through December 2, not a measure of project quality or a final year-end total.
+
 ## Achievements and learning
 
 - **KCB Tujiajiri Scholarship (2026):** Supports my ICT Certificate training at Yatta Technical and Vocational College. KCB Foundation describes Tujiajiri as a vocational-skills and enterprise-development programme delivered through participating training institutions ([programme information](https://foundation.kcbgroup.com/programs/2jiajiri/)).
@@ -78,16 +104,9 @@ A WordPress-based website prototype for Yatta Technical and Vocational College, 
 - **DigiKen:** Digital skills training certificate.
 - **Swahilipot:** 2026 hackathon participation certificate.
 - Built and deployed practical web application prototypes using GitHub and Vercel.
-- Configured and maintained this portfolio as a Render Static Site connected to GitHub, using automatic deployments from the main branch and checking deployment status.
+- Configured and maintained this portfolio as a Render Static Site connected to GitHub. The production service tracks the main branch, while this review version is deployed separately from the `portfolio/2026-developer-journey` branch.
 - Practised relational database design, SQL migrations, authentication concepts, role-based permissions and Row Level Security.
 - Built practical Node.js experience through Vercel serverless API functions for the Stellah’s Poultry Shop project, including request handling and order validation.
-- Explored M-PESA Daraja integration in a sandbox environment; this is not live payment processing.
-
-## Education
-
-- **Mount Kenya University** — Undergraduate studies in Information and Communication Technology (ICT).
-- **Yatta Technical and Vocational College** — Certificate in Information Communication Technology (ICT), 2026–present; my training is supported through the KCB Tujiajiri Scholarship.
-- **St. Michael Secondary School** — Kenya Certificate of Secondary Education (KCSE), 2021–2024; **Mean Grade: C Plain**.
 
 ## Learning goals
 
