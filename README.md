@@ -95,7 +95,7 @@ My 2026 progress has moved across practical computer support and networking; res
 
 ### GitHub Wrapped 2026 snapshot
 
-The GitHub Wrapped snapshot shared on 2 December 2026 reported **169 commits**, **26 active days**, a **6-day streak** and a **Top 50%** activity ranking. November was the strongest month in the snapshot. These are a point-in-time account activity summary, not a measure of project quality or a final year-end total.
+The GitHub Wrapped snapshot shared on 2 December 2026 reported **170 contributions**, **27 active days**, a **6-day longest streak** and **8 pull requests**. November was the strongest month, with **151 contributions**. These are point-in-time account activity metrics through December 2, not a measure of project quality or a final year-end total.
 
 ## Achievements and learning
 
