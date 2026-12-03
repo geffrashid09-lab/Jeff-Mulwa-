@@ -97,6 +97,15 @@ My 2026 progress has moved across practical computer support and networking; res
 
 The GitHub Wrapped snapshot shared on 2 December 2026 reported **170 contributions**, **27 active days**, a **6-day longest streak** and **8 pull requests**. November was the strongest month, with **151 contributions**. These are point-in-time account activity metrics through December 2, not a measure of project quality or a final year-end total.
 
+
+### Live GitShine profile
+
+[View my live GitShine GitHub stats](https://gitshine.com/stats/geffrashid09-lab) · [View my 2026 GitHub Wrapped](https://gitshine.com/wrapped/geffrashid09-lab)
+
+[![Jeff Mulwa's GitHub stats on GitShine](https://gitshine.com/card/geffrashid09-lab)](https://gitshine.com/stats/geffrashid09-lab)
+
+GitShine refreshes current-year activity during the year. Its language breakdown is based on public, non-fork repositories, so it may not represent work in private repositories. Private contributions can appear only as an aggregate when the GitHub profile setting to show private contributions is enabled; private repository names and details are not displayed here.
+
 ## Achievements and learning
 
 - **KCB Tujiajiri Scholarship (2026):** Supports my ICT Certificate training at Yatta Technical and Vocational College. KCB Foundation describes Tujiajiri as a vocational-skills and enterprise-development programme delivered through participating training institutions ([programme information](https://foundation.kcbgroup.com/programs/2jiajiri/)).
