@@ -100,9 +100,11 @@ The GitHub Wrapped snapshot shared on 2 December 2026 reported **170 contributio
 
 ### Live GitShine profile
 
-[View my live GitShine GitHub stats](https://gitshine.com/stats/geffrashid09-lab) · [View my 2026 GitHub Wrapped](https://gitshine.com/wrapped/geffrashid09-lab)
+[View my live GitShine GitHub stats](https://gitshine.com/stats/geffrashid09-lab) · [View my 2026 GitHub Wrapped](https://gitshine.com/wrapped/geffrashid09-lab/2026)
 
 [![Jeff Mulwa's GitHub stats on GitShine](https://gitshine.com/card/geffrashid09-lab)](https://gitshine.com/stats/geffrashid09-lab)
+
+[![Jeff Mulwa's top GitHub languages](https://gitshine.com/card/geffrashid09-lab?layout=languages)](https://gitshine.com/stats/geffrashid09-lab)
 
 GitShine refreshes current-year activity during the year. Its language breakdown is based on public, non-fork repositories, so it may not represent work in private repositories. Private contributions can appear only as an aggregate when the GitHub profile setting to show private contributions is enabled; private repository names and details are not displayed here.
 
