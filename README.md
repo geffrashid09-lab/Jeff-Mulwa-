@@ -19,7 +19,7 @@ These reflect technologies and concepts I have used in coursework and practical 
 - **IT support and hardware:** PC assembly, hardware troubleshooting, computer maintenance, Windows and application installation, antivirus installation, MS Office and basic user support
 - **Networking:** LAN setup, IP addressing, network cabling and basic router configuration
 - **Programming and web development:** HTML5, CSS3, JavaScript, React.js, Next.js and Django (practical exposure during the Swahilipot Technology Department attachment), Node.js (practical experience building Vercel serverless functions), Python (used to develop CLEARCALL), basic C and responsive layouts
-- **Backend and data:** SQL, PostgreSQL, SQLite, Supabase, relational database design and REST API concepts
+- **Backend and data:** SQL, PostgreSQL, SQLite, Supabase backend architecture, database management, relational schema and migration planning, Supabase Auth, role-based access control (RBAC), Row Level Security (RLS), frontend/backend integration and REST API concepts
 - **Application and video processing:** Streamlit (Python app framework), OpenCV (video/frame processing) and SHA-256 hashing (file-integrity verification)
 - **Development environments and editors:** Windows, Ubuntu Linux through WSL, Visual Studio Code (VS Code), Windows Notepad and Docker Desktop (local development/container tooling)
 - **Developer tools and deployment:** Git, GitHub, PowerShell, Supabase CLI, npm/npx, Vercel, Render (static-site hosting and Git-connected deployments) and WordPress (website prototyping)
@@ -91,11 +91,11 @@ An independent, research-first football incident assessment prototype focused in
 
 ### 5. SwahiliPot Connect — Institutional Attachment Portal
 
-A collaborative institutional project developed in the Swahilipot Hub Foundation Technology Department to support attachment coordination. I contributed as a member of the Technology Department team during my attachment; this was team work, not a project I claim to have built independently.
+A collaborative institutional project developed with the SwahiliPot Connect owner, building on my earlier contribution in the Swahilipot Hub Foundation Technology Department. I worked directly with the owner through project planning and implementation, providing technical direction and hands-on collaboration, particularly on the backend and Supabase integration. This was a shared effort, not a project I claim to have built independently.
 
 The portal provides role-aware workspaces for institutional administrators, HR, department heads, supervisors, staff and attachées, with workflows for placement management, progress tracking, weekly reports, learning resources and messaging.
 
-**Technology:** React, Vite, TypeScript, Supabase Auth, Supabase/PostgreSQL, Row Level Security (RLS), Supabase Realtime, GitHub Actions and Vercel.
+**Technology and applied skills:** React, Vite, TypeScript, Supabase backend architecture, PostgreSQL database management, schema and migration planning, Supabase Auth, role-based access control (RBAC), Row Level Security (RLS), Supabase Realtime, frontend integration, testing, GitHub Actions and Vercel.
 
 **Current stage:** Live production portal, with further institutional pilot-readiness checks ongoing. Remaining checks include reconciling the hosted migration ledger with repository migrations, administrator onboarding, browser-based acceptance testing and review of authentication, email, backup, MFA and privacy settings. A live deployment does not by itself mean every institutional workflow has passed acceptance.
 
