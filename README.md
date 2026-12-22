@@ -89,6 +89,17 @@ An independent, research-first football incident assessment prototype focused in
 
 **Source code:** Local development project; a public GitHub repository is not currently listed.
 
+### 5. SwahiliPot Connect — Institutional Attachment Portal
+
+An institutional attachment coordination portal supporting attachées, supervisors, department heads and HR through role-aware workspaces, placement management, progress tracking, weekly reports, learning resources and messaging. Developed in the context of my Swahilipot Technology Department attachment.
+
+**Technology:** React/Vite, TypeScript, Supabase Auth, Supabase/PostgreSQL, Row Level Security, Supabase Realtime, GitHub Actions and Vercel.
+
+**Current stage:** Live production portal with ongoing release hardening and institutional pilot readiness checks. The repository documents remaining migration-ledger reconciliation, administrator onboarding and browser acceptance/security configuration checks; deployment alone is not presented as proof that every institutional workflow is fully accepted.
+
+- [Live portal](https://swahilipot-attachee-connect.vercel.app/)
+- [Project repository](https://github.com/dulladollar254-ux/Swahilipot-Attachee-connect) (private; access subject to repository owner permission)
+
 ## 2026 development journey
 
 My 2026 progress has moved across practical computer support and networking; responsive web applications for community and small-business needs; backend and database development; and Python-based research software involving video processing and evidence integrity. This reflects growing exposure to frontend development, backend logic, relational databases, deployment, access control and software testing.
