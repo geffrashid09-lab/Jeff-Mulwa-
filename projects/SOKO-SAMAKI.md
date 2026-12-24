@@ -1,24 +1,25 @@
-# Soko Samaki — Ocean Hackchallenge 2026
+# Soko Samaki — Ocean Hackchallenge 2026 Prototype
 
 **Project context:** Ocean Hackchallenge 2026 at Swahilipot Hub, Mombasa, Kenya  
-**Participation:** Hackathon participant and project developer  
-**Status:** Hackathon project / development in progress; further implementation details and current project status should be confirmed from the codebase before presenting them as completed.
+**Status:** Hackathon prototype  
+**Participation:** Participant and project developer
 
 ## Project overview
 
-Soko Samaki is a fish-market-related digital project developed during Ocean Hackchallenge 2026 at Swahilipot. It is part of my practical project experience exploring technology for ocean and blue-economy challenges.
+Soko Samaki was developed as a prototype during Ocean Hackchallenge 2026 at Swahilipot. It explored a digital solution related to fish markets and blue-economy challenges.
 
 ## What this portfolio entry records
 
 - Participated in Ocean Hackchallenge 2026 at Swahilipot Hub.
-- Worked on developing Soko Samaki during the challenge.
-- Presented and discussed technical ideas in a collaborative hackathon setting.
-- Project source code exists, but this portfolio entry does not claim a production release, deployment, adoption, or specific technical features that have not yet been verified.
+- Worked on developing the Soko Samaki prototype during the challenge.
+- Gained practical experience in prototype development, problem-solving and hackathon collaboration.
+- The project was a prototype, not a production-ready platform or commercially launched product.
+- Specific implemented features, technology stack, team contribution split, and any later continuation should be verified from the source code before being described publicly.
 
 ## Event photos
 
-Photos documenting my participation and project-development work at the event are being prepared for the portfolio gallery. They should be added after image optimization and confirmation of any other participants' photo/privacy preferences.
+Photos document my participation and project-development work at the event. They can be added to the portfolio gallery after image optimization and confirmation of any other participants' photo/privacy preferences.
 
-## Next documentation update
+## Future documentation
 
-Verify the project's README, stack, implemented features, team/contribution split, and current run/deployment status against the source code before expanding this entry or adding a public demo link.
+If this prototype is continued, update the entry separately with verified implementation changes, current status, and an accurate contribution description.
