@@ -1,4 +1,4 @@
-﻿# Soko Samaki â€” Ocean Hackchallenge 2026 Prototype
+# Soko Samaki — Ocean Hackchallenge 2026 Prototype
 
 **Project context:** Ocean Hackchallenge 2026 at Swahilipot Hub, Mombasa, Kenya  
 **Status:** Hackathon prototype  
