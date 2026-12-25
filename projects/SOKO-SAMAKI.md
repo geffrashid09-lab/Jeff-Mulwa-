@@ -12,7 +12,7 @@ Soko Samaki was developed as a prototype during Ocean Hackchallenge 2026 at Swah
 
 - Participated in Ocean Hackchallenge 2026 at Swahilipot Hub.
 - Worked on developing the Soko Samaki prototype during the challenge.
-- Gained practical experience in prototype development, problem-solving and hackathon collaboration.
+- Practised note-taking and information capture during project work, alongside prototype development, problem-solving and hackathon collaboration.
 - The project was a prototype, not a production-ready platform or commercially launched product.
 - Specific implemented features, technology stack, team contribution split, and any later continuation should be verified from the source code before being described publicly.
 
