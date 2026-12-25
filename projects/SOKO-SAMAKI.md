@@ -18,12 +18,14 @@ Soko Samaki was developed as a prototype during Ocean Hackchallenge 2026 at Swah
 
 ## Event photos
 
-The seven event photos are included in the repository as a ZIP archive for review and later gallery integration:
+Two individual speaking portraits from Ocean Hackchallenge 2026 at Swahilipot Hub.
 
-[Download the Soko Samaki Ocean Hackchallenge 2026 photo archive](../soko-samaki-7-photos-github-ready.zip)
+![Geoffrey Mutinda speaking at Ocean Hackchallenge 2026](../assets/images/soko-samaki/soko-samaki-ocean-hackchallenge-2026-speaking-closeup.jpg)
 
-Photos document my participation and project-development work at the event. Individual images have not yet been integrated into the live portfolio gallery; any photos showing other participants should be checked for privacy preferences before public gallery use.
+![Geoffrey Mutinda presenting at Ocean Hackchallenge 2026](../assets/images/soko-samaki/soko-samaki-ocean-hackchallenge-2026-speaking-profile.jpg)
 
+The portraits highlight my participation and presentation at the event. Other group/event photos remain in the original archive and are not included in this individual-photo gallery.
 ## Future documentation
 
 If this prototype is continued, update the entry separately with verified implementation changes, current status, and an accurate contribution description.
+
