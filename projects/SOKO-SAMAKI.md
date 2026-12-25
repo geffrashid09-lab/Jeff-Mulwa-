@@ -18,7 +18,11 @@ Soko Samaki was developed as a prototype during Ocean Hackchallenge 2026 at Swah
 
 ## Event photos
 
-Photos document my participation and project-development work at the event. They can be added to the portfolio gallery after image optimization and confirmation of any other participants' photo/privacy preferences.
+The seven event photos are included in the repository as a ZIP archive for review and later gallery integration:
+
+[Download the Soko Samaki Ocean Hackchallenge 2026 photo archive](../soko-samaki-7-photos-github-ready.zip)
+
+Photos document my participation and project-development work at the event. Individual images have not yet been integrated into the live portfolio gallery; any photos showing other participants should be checked for privacy preferences before public gallery use.
 
 ## Future documentation
 
