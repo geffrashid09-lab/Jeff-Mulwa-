@@ -83,11 +83,15 @@ A WordPress-based website prototype for Yatta Technical and Vocational College, 
 
 An independent, research-first football incident assessment prototype focused initially on handball incidents. CLEARCALL organises match evidence and supports structured, human-reviewed assessments; it does not make or replace refereeing decisions.
 
-**Technology:** Python, Streamlit, SQLite, OpenCV and SHA-256 hashing.
+**Phase 3 implementation:** A separate authenticated Streamlit workspace, owner/reviewer access controls, PostgreSQL row-level security, private evidence-storage lifecycle, trusted server-side SHA-256 verification, retry and audit handling, immutable evidence-object protections, and a 128 MiB upload limit. The hosted app passes its selected storage provider to the trusted Edge Function, which rejects provider mismatches before storage access or lifecycle changes. No automatic provider fallback is allowed.
 
-**Current stage:** Local research prototype, Phase 2 — Evidence Integrity & Traceability. Current work includes registered video evidence, frame extraction, evidence hashes and integrity verification. It is still under development and is not presented as a production officiating system.
+**Validation completed:** 97 automated evidence-lifecycle tests passed, including the trusted Edge Function type-check and secret-resolution tests. All 11 PostgreSQL authorization tests passed, with all seven migrations applied in order. The disposable Local Supabase integration also passed with two temporary users, authentication, the trusted Edge Function, Storage HTTP, lifecycle/retry, revocation, RLS and the 128 MiB upload limit.
 
-**Source code:** Local development project; a public GitHub repository is not currently listed.
+**Current stage:** Phase 3 remains in development. The Supabase integration path has been validated on an ephemeral local test stack, not a live hosted Supabase project. The R2 adapter and server-side verification path are implemented but have not been tested against a live Cloudflare R2 endpoint. The hosted application has not been deployed, and real-user or pilot readiness is not claimed.
+
+**Technology:** Python, Streamlit, PostgreSQL, Supabase Auth and Storage, Edge Functions, S3-compatible R2 storage, OpenCV, SHA-256, GitHub Actions and automated integration testing.
+
+**Source code:** Private development repository; access is not publicly listed. No public real-user demo is available.
 
 ### 5. SwahiliPot Connect — Institutional Attachment Portal
 
